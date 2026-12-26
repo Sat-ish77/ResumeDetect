@@ -1,0 +1,16 @@
+.env
+*.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+corpus/
+data/
+*.jsonl
+*.pdf
+*.docx
+results/elevateu_pdfs/
+results/free_detector_sample/
+results/paraphrase_sample/
+results/paraphrased/
+.DS_Store

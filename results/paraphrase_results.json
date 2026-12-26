@@ -1,0 +1,244 @@
+{
+  "experiment": "paraphrasing robustness (proposal step 5)",
+  "paraphraser": "Vamsi/T5_Paraphrase_Paws (T5-base, free, local, CPU)",
+  "method": "one automatic paraphrase round on the 216 AI resumes (36 generated + 180 enhanced); sentences of 8+ words paraphrased with sampling (top_k=120, top_p=0.98); short lines left unchanged; authentic resumes not paraphrased",
+  "n_paraphrased": 216,
+  "paraphrase_stats": {
+    "resumes_done": 216,
+    "sentences_seen": 5625,
+    "sentences_paraphrased": 5427,
+    "sentences_unchanged_short": 5503,
+    "identical_after_retry": 196,
+    "failed_kept_original": 2,
+    "resumes_identical_to_original": 0,
+    "resumes_empty": 0
+  },
+  "models": {
+    "baseline_tfidf_xgboost": {
+      "description": "TF-IDF + XGBoost baseline (same setup as train_baseline.py)",
+      "seeds": "deterministic (seed 42)",
+      "original": {
+        "accuracy": 0.9052863436123348,
+        "per_class_recall": {
+          "authentic": 0.9705882352941176,
+          "ai_generated": 1.0,
+          "ai_enhanced": 0.8
+        },
+        "binary_accuracy": 0.9229074889867841,
+        "confusion_matrix": [
+          [
+            231,
+            0,
+            7
+          ],
+          [
+            0,
+            36,
+            0
+          ],
+          [
+            28,
+            8,
+            144
+          ]
+        ],
+        "n": 454,
+        "evaded_as_authentic": {
+          "ai_generated": 0,
+          "ai_enhanced": 28,
+          "ai_total": 28
+        }
+      },
+      "paraphrased": {
+        "accuracy": 0.8722466960352423,
+        "per_class_recall": {
+          "authentic": 0.9705882352941176,
+          "ai_generated": 1.0,
+          "ai_enhanced": 0.7166666666666667
+        },
+        "binary_accuracy": 0.8964757709251101,
+        "confusion_matrix": [
+          [
+            231,
+            0,
+            7
+          ],
+          [
+            0,
+            36,
+            0
+          ],
+          [
+            40,
+            11,
+            129
+          ]
+        ],
+        "n": 454,
+        "evaded_as_authentic": {
+          "ai_generated": 0,
+          "ai_enhanced": 40,
+          "ai_total": 40
+        }
+      },
+      "drop_paraphrased_minus_original": {
+        "accuracy": 0.033,
+        "binary_accuracy": 0.0264,
+        "recall_ai_generated": 0.0,
+        "recall_ai_enhanced": 0.0833
+      }
+    },
+    "distilbert": {
+      "description": "DistilBERT fine-tuned, seed 42 only",
+      "seeds": "42 only (main experiment used 5 seeds)",
+      "original": {
+        "accuracy": 0.9273127753303965,
+        "per_class_recall": {
+          "authentic": 0.9831932773109243,
+          "ai_generated": 0.2777777777777778,
+          "ai_enhanced": 0.9833333333333333
+        },
+        "binary_accuracy": 0.9845814977973568,
+        "confusion_matrix": [
+          [
+            234,
+            0,
+            4
+          ],
+          [
+            0,
+            10,
+            26
+          ],
+          [
+            3,
+            0,
+            177
+          ]
+        ],
+        "n": 454,
+        "evaded_as_authentic": {
+          "ai_generated": 0,
+          "ai_enhanced": 3,
+          "ai_total": 3
+        }
+      },
+      "paraphrased": {
+        "accuracy": 0.8458149779735683,
+        "per_class_recall": {
+          "authentic": 0.9831932773109243,
+          "ai_generated": 0.027777777777777776,
+          "ai_enhanced": 0.8277777777777777
+        },
+        "binary_accuracy": 0.9229074889867841,
+        "confusion_matrix": [
+          [
+            234,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            35
+          ],
+          [
+            31,
+            0,
+            149
+          ]
+        ],
+        "n": 454,
+        "evaded_as_authentic": {
+          "ai_generated": 0,
+          "ai_enhanced": 31,
+          "ai_total": 31
+        }
+      },
+      "drop_paraphrased_minus_original": {
+        "accuracy": 0.0815,
+        "binary_accuracy": 0.0617,
+        "recall_ai_generated": 0.25,
+        "recall_ai_enhanced": 0.1556
+      },
+      "cross_check_stored_seed42_mean_accuracy": 0.9284,
+      "cross_check_matches": true
+    },
+    "roberta": {
+      "description": "RoBERTa fine-tuned, seed 42 only",
+      "seeds": "42 only (main experiment used 5 seeds)",
+      "original": {
+        "accuracy": 0.9449339207048458,
+        "per_class_recall": {
+          "authentic": 1.0,
+          "ai_generated": 0.3055555555555556,
+          "ai_enhanced": 1.0
+        },
+        "binary_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            238,
+            0,
+            0
+          ],
+          [
+            0,
+            11,
+            25
+          ],
+          [
+            0,
+            0,
+            180
+          ]
+        ],
+        "n": 454,
+        "evaded_as_authentic": {
+          "ai_generated": 0,
+          "ai_enhanced": 0,
+          "ai_total": 0
+        }
+      },
+      "paraphrased": {
+        "accuracy": 0.9405286343612335,
+        "per_class_recall": {
+          "authentic": 1.0,
+          "ai_generated": 0.2777777777777778,
+          "ai_enhanced": 0.9944444444444445
+        },
+        "binary_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            238,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            26
+          ],
+          [
+            0,
+            1,
+            179
+          ]
+        ],
+        "n": 454,
+        "evaded_as_authentic": {
+          "ai_generated": 0,
+          "ai_enhanced": 0,
+          "ai_total": 0
+        }
+      },
+      "drop_paraphrased_minus_original": {
+        "accuracy": 0.0044,
+        "binary_accuracy": 0.0,
+        "recall_ai_generated": 0.0278,
+        "recall_ai_enhanced": 0.0056
+      },
+      "cross_check_stored_seed42_mean_accuracy": 0.9463,
+      "cross_check_matches": true
+    }
+  }
+}

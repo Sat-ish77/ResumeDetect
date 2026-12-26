@@ -1,0 +1,275 @@
+{
+  "sets": {
+    "test_split": {
+      "baseline": {
+        "accuracy": 0.9053,
+        "binary_accuracy": 0.9229,
+        "authentic": 0.9706,
+        "ai_generated": 1.0,
+        "ai_enhanced": 0.8,
+        "confusion_matrix": [
+          [
+            231,
+            0,
+            7
+          ],
+          [
+            0,
+            36,
+            0
+          ],
+          [
+            28,
+            8,
+            144
+          ]
+        ]
+      },
+      "distilbert": {
+        "accuracy": 0.9269,
+        "binary_accuracy": 0.9907,
+        "authentic": 0.9882,
+        "ai_generated": 0.2111,
+        "ai_enhanced": 0.9889,
+        "confusion_matrix": [
+          [
+            1176,
+            0,
+            14
+          ],
+          [
+            0,
+            38,
+            142
+          ],
+          [
+            7,
+            3,
+            890
+          ]
+        ]
+      },
+      "roberta": {
+        "accuracy": 0.9493,
+        "binary_accuracy": 0.9987,
+        "authentic": 1.0,
+        "ai_generated": 0.4167,
+        "ai_enhanced": 0.9889,
+        "confusion_matrix": [
+          [
+            1190,
+            0,
+            0
+          ],
+          [
+            0,
+            75,
+            105
+          ],
+          [
+            3,
+            7,
+            890
+          ]
+        ]
+      }
+    },
+    "heldout_gptoss": {
+      "baseline": {
+        "accuracy": 0.9419,
+        "binary_accuracy": 0.9742,
+        "authentic": 0.9706,
+        "ai_generated": 0.9167,
+        "ai_enhanced": 0.8333,
+        "confusion_matrix": [
+          [
+            231,
+            0,
+            7
+          ],
+          [
+            0,
+            11,
+            1
+          ],
+          [
+            1,
+            9,
+            50
+          ]
+        ]
+      },
+      "roberta": {
+        "accuracy": 0.9613,
+        "binary_accuracy": 1.0,
+        "authentic": 1.0,
+        "ai_generated": 0.0,
+        "ai_enhanced": 1.0,
+        "confusion_matrix": [
+          [
+            238,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12
+          ],
+          [
+            0,
+            0,
+            60
+          ]
+        ]
+      }
+    },
+    "heldout_gpt4o": {
+      "baseline": {
+        "accuracy": 0.8258,
+        "binary_accuracy": 0.8645,
+        "authentic": 0.9958,
+        "ai_generated": 0.9167,
+        "ai_enhanced": 0.1333,
+        "confusion_matrix": [
+          [
+            237,
+            0,
+            1
+          ],
+          [
+            1,
+            11,
+            0
+          ],
+          [
+            40,
+            12,
+            8
+          ]
+        ]
+      },
+      "roberta": {
+        "accuracy": 0.9581,
+        "binary_accuracy": 1.0,
+        "authentic": 1.0,
+        "ai_generated": 0.0,
+        "ai_enhanced": 0.9833,
+        "confusion_matrix": [
+          [
+            238,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12
+          ],
+          [
+            0,
+            1,
+            59
+          ]
+        ]
+      }
+    },
+    "heldout_claude": {
+      "baseline": {
+        "accuracy": 0.8065,
+        "binary_accuracy": 0.8097,
+        "authentic": 0.9874,
+        "ai_generated": 0.9167,
+        "ai_enhanced": 0.0667,
+        "confusion_matrix": [
+          [
+            235,
+            0,
+            3
+          ],
+          [
+            1,
+            11,
+            0
+          ],
+          [
+            55,
+            1,
+            4
+          ]
+        ]
+      },
+      "roberta": {
+        "accuracy": 0.9613,
+        "binary_accuracy": 1.0,
+        "authentic": 1.0,
+        "ai_generated": 0.0,
+        "ai_enhanced": 1.0,
+        "confusion_matrix": [
+          [
+            238,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12
+          ],
+          [
+            0,
+            0,
+            60
+          ]
+        ]
+      }
+    },
+    "elevateu": {
+      "baseline": {
+        "accuracy": 0.6333,
+        "binary_accuracy": 0.9667,
+        "authentic": null,
+        "ai_generated": null,
+        "ai_enhanced": 0.6333,
+        "counts": {
+          "authentic": 1,
+          "ai_generated": 10,
+          "ai_enhanced": 19
+        }
+      },
+      "roberta": {
+        "accuracy": 0.7333,
+        "binary_accuracy": 1.0,
+        "authentic": null,
+        "ai_generated": null,
+        "ai_enhanced": 0.7333,
+        "counts": {
+          "authentic": 0,
+          "ai_generated": 8,
+          "ai_enhanced": 22
+        },
+        "note": "full-corpus fine-tune, seed 42, 256 tokens"
+      }
+    }
+  },
+  "detectors": {
+    "gptzero": {
+      "ai_enhanced": 1.0,
+      "ai_generated": 1.0,
+      "authentic": 1.0
+    },
+    "originality": {
+      "ai_enhanced": 1.0,
+      "ai_generated": 1.0,
+      "authentic": 1.0
+    },
+    "originality_paraphrase": {
+      "ai_enhanced": 0.4,
+      "ai_generated": 1.0
+    },
+    "gptzero_paraphrase": {
+      "ai_enhanced": 0.6,
+      "ai_generated": 1.0
+    }
+  }
+}

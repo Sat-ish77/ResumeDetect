@@ -1,0 +1,60 @@
+{
+  "gptzero": {
+    "21298336": "human",
+    "21807224": "human",
+    "24083609": "human",
+    "28630325": "human",
+    "38535335": "human",
+    "enh-claude-18752129": "ai",
+    "enh-gpt4o-12635195": "ai",
+    "enh-gpt4o-18752129": "ai",
+    "enh-gptoss-12635195": "ai",
+    "enh-gptoss-18752129": "ai",
+    "gen-claude-p01-jd_backend_python": "ai",
+    "gen-gpt4o-p01-jd_backend_python": "ai",
+    "gen-gpt4o-p02-jd_backend_python": "ai",
+    "gen-gptoss-p01-jd_backend_python": "ai",
+    "gen-gptoss-p02-jd_backend_python": "ai"
+  },
+  "originality": {
+    "21298336": "human",
+    "21807224": "human",
+    "24083609": "human",
+    "28630325": "human",
+    "38535335": "human",
+    "enh-claude-18752129": "ai",
+    "enh-gpt4o-12635195": "ai",
+    "enh-gpt4o-18752129": "ai",
+    "enh-gptoss-12635195": "ai",
+    "enh-gptoss-18752129": "ai",
+    "gen-claude-p01-jd_backend_python": "ai",
+    "gen-gpt4o-p01-jd_backend_python": "ai",
+    "gen-gpt4o-p02-jd_backend_python": "ai",
+    "gen-gptoss-p01-jd_backend_python": "ai",
+    "gen-gptoss-p02-jd_backend_python": "ai"
+  },
+  "originality_paraphrase": {
+    "gen-claude-p02-jd_backend_python": "ai",
+    "gen-gpt4o-p05-jd_electrical": "ai",
+    "gen-gptoss-p06-jd_electrical": "ai",
+    "gen-claude-p01-jd_backend_python": "ai",
+    "gen-gpt4o-p03-jd_data_engineer": "ai",
+    "enh-claude-90867631": "human",
+    "enh-gpt4o-12334140": "ai",
+    "enh-gptoss-24083609": "ai",
+    "enh-claude-52246737": "human",
+    "enh-gpt4o-46260230": "human"
+  },
+  "gptzero_paraphrase": {
+    "gen-claude-p02-jd_backend_python": "ai",
+    "gen-gpt4o-p05-jd_electrical": "ai",
+    "gen-gptoss-p06-jd_electrical": "ai",
+    "gen-claude-p01-jd_backend_python": "ai",
+    "gen-gpt4o-p03-jd_data_engineer": "ai",
+    "enh-claude-90867631": "ai",
+    "enh-gpt4o-12334140": "ai",
+    "enh-gptoss-24083609": "ai",
+    "enh-claude-52246737": "human",
+    "enh-gpt4o-46260230": "human"
+  }
+}
